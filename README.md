@@ -14,7 +14,7 @@ Plan your day with a calendar, to-do list, sticky notes, and adorable stickers �
 ✅ **Sticker Pack** — drag & drop cute stickers onto your notes!  
 ✅ **Mascot Buddy** — adds a touch of charm to your workspace.  
 ✅ **Data Persistence** — all data (notes, todos, stickers) are saved in your browser’s local storage.  
-✅ **Responsive Design** — fully functional on both desktop 💻 and mobile 📱.
+✅ **Responsive Design** — fully functional on desktop and for mobile it will release soon.
 
 ---
 
