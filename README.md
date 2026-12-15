@@ -1,30 +1,30 @@
 # 🪶 My Planner App
 
-Welcome to **My Planner App** — a personal daily planner built with ❤️ using **React**!  
-Plan your day with a calendar, to-do list, sticky notes, and adorable stickers — all in one place.
+A little space to plan your days, organise your thoughts, and make everyday tasks feel a bit prettier. 🌷
 
----
+This was one of my personal free-time projects. I wanted to build something of my own, experiment with React, and have fun with the creative side of frontend development. I imagined a planner that felt less like a productivity tool and more like a cute little personal workspace.
 
-## 🌟 Features
+So, I added calendars, sticky notes, to-do lists, and even some adorable stickers!
 
-✅ **Landing Page with Sign-Up** — simple entry screen before accessing your planner.  
-✅ **Interactive Calendar** — pick any date to view or add notes & tasks.  
-✅ **Sticky Notes** — jot down thoughts for each day.  
-✅ **To-Do List** — manage daily tasks effortlessly.  
-✅ **Sticker Pack** — drag & drop cute stickers onto your notes!  
-✅ **Mascot Buddy** — adds a touch of charm to your workspace.  
-✅ **Data Persistence** — all data (notes, todos, stickers) are saved in your browser’s local storage.  
-✅ **Responsive Design** — fully functional on desktop and for mobile it will release soon.
+## Features
 
----
+- **Interactive Calendar:** Select dates and organise your day.
+- **Sticky Notes:** Write down thoughts and reminders.
+- **To-Do List:** Keep track of daily tasks.
+- **Drag-and-Drop Stickers:** Decorate your planner with cute stickers.
+- **Mascot Buddy:** A little companion for your workspace.
+- **Local Storage:** Your notes, tasks, and stickers stay saved in your browser.
+- **Responsive UI:** Designed with different screen sizes in mind.
 
-## 🖥️ Tech Stack
+## Tech Stack
 
-- **Frontend:** React.js  
-- **Styling:** CSS3  
-- **Routing:** React Router DOM  
-- **Data Storage:** Local Storage  
-- **Deployment:** Vercel  
+- React.js
+- CSS3
+- React Router DOM
+- Browser Local Storage
+- Vercel
 
----
+## What I Learned
+
+Building this project gave me hands-on practice with React components, state management, routing, drag-and-drop interactions, and browser local storage. More importantly, it gave me room to experiment with UI design and build something simply because I enjoyed creating it.
 
